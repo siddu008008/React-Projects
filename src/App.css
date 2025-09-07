@@ -1,0 +1,56 @@
+body {
+    background-color: greenyellow;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h1 { text-align: center;}
+.container {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 30px;
+}
+.container > input {
+    width: 250px;
+    height: 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.container > button {
+
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    font-size: x-large;
+    background-color: orangered;
+    color: #fff;
+    border: 2px solid #fff;
+}
+.container-todo {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container-todo-wrap {
+    margin-top: 10px;
+    width: 400px;
+    display: flex;
+ justify-content: space-between;
+ border:  2px solid rgb(12, 102, 236);
+ background-color: #fff;
+ border-radius: 8px;
+ padding: 10px;
+}
+.todo {
+    display: flex;
+    align-items: center;
+}
+.todo > button {
+    width: 70px;
+    height: 30px;
+    font-weight:600;
+    background-color: red;
+    color: #fff;
+}
+
+
